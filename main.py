@@ -6,13 +6,15 @@ def play_game():
     score = 0
     letters = ["A", "B", "C", "D"]
 
-    for question in questions:
+    shuffled_questions = random.sample(questions, len(questions))
+
+    for question in shuffled_questions:
         print()
         print(question["question"])
 
         for i in range(len(question["options"])):
             print(letters[i] + ". " + question["options"][i])
-
+            
         print("Press a button to choose your answer.")
         answer = get_answer()
 
