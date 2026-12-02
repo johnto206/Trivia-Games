@@ -20,6 +20,7 @@ def play_game():
     print("")
 
     for question_number, question in enumerate(shuffled_questions, start=1):
+        show_feedback(False)
         print()
         print("Question", question_number, "of", len(shuffled_questions))
         print(question["question"])
