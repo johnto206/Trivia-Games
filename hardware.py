@@ -1,4 +1,4 @@
-from gpiozero import LED, Buzzer
+from gpiozero import LED, TonalBuzzer
 from time import sleep
 
 # BCM GPIO pin numbers.
@@ -6,7 +6,8 @@ LED_PIN = 20
 BUZZER_PIN = 21
 
 led = LED(LED_PIN)
-buzzer = Buzzer(BUZZER_PIN)
+# A passive buzzer needs a changing PWM signal to produce a tone.
+buzzer = TonalBuzzer(BUZZER_PIN)
 
 
 def led_on():
@@ -20,47 +21,47 @@ def led_off():
 
 
 def buzzer_on():
-    """Turn the buzzer on."""
-    buzzer.on()
+    """Play a tone on the passive buzzer."""
+    buzzer.play(440)
 
 
 def buzzer_off():
-    """Turn the buzzer off."""
-    buzzer.off()
+    """Stop the passive buzzer."""
+    buzzer.stop()
 
 
 def test_hardware():
-    """Test the LED and buzzer separately."""
-    print("Testing LED...")
+    """Test the LED and passive buzzer separately."""
+    print("Testing LED on GPIO", LED_PIN)
     led.on()
     sleep(1)
     led.off()
 
     sleep(0.5)
 
-    print("Testing buzzer...")
-    buzzer.on()
+    print("Testing passive buzzer on GPIO", BUZZER_PIN)
+    buzzer.play(440)
     sleep(0.5)
-    buzzer.off()
+    buzzer.stop()
 
     print("Hardware test complete.")
 
 
 def show_feedback(correct):
-    """Give visual feedback for a correct answer and audio for an incorrect one."""
+    """LED for a correct answer; tone for an incorrect answer."""
     if correct:
         led.on()
         sleep(0.5)
         led.off()
     else:
-        buzzer.on()
+        buzzer.play(440)
         sleep(0.3)
-        buzzer.off()
+        buzzer.stop()
 
 
 def close_hardware():
-    """Release GPIO resources."""
+    """Turn off outputs and release GPIO resources."""
     led.off()
-    buzzer.off()
+    buzzer.stop()
     led.close()
     buzzer.close()
