@@ -5,9 +5,13 @@ from time import sleep
 LED_PIN = 20
 BUZZER_PIN = 21
 
-led = LED(LED_PIN)
+# Start the LED off when this module initializes.
+led = LED(LED_PIN, initial_value=False)
+led.off()
+
 # A passive buzzer needs a changing PWM signal to produce a tone.
 buzzer = TonalBuzzer(BUZZER_PIN)
+buzzer.stop()
 
 
 def led_on():
