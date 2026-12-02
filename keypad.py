@@ -1,15 +1,16 @@
 from gpiozero import DigitalOutputDevice, DigitalInputDevice
 from time import sleep
 
-# These GPIO pins are placeholders until the keypad wiring is confirmed.
+# Confirmed keypad GPIO pins (BCM numbering).
 row = DigitalOutputDevice(5, initial_value=True)
 
 columns = [
-    DigitalInputDevice(6, pull_up=False),
-    DigitalInputDevice(13, pull_up=False),
-    DigitalInputDevice(19, pull_up=False),
-    DigitalInputDevice(26, pull_up=False)
+    DigitalInputDevice(24, pull_up=False),
+    DigitalInputDevice(23, pull_up=False),
+    DigitalInputDevice(8, pull_up=False),
+    DigitalInputDevice(25, pull_up=False)
 ]
+
 
 def get_answer():
     while True:
@@ -22,6 +23,7 @@ def get_answer():
                         sleep(0.05)
 
                     return i
+
 
 def close_keypad():
     row.close()
