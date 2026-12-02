@@ -48,11 +48,16 @@ def test_hardware():
 
 
 def show_feedback(correct):
-    """LED for a correct answer; tone for an incorrect answer."""
+    """Flash the LED for a correct answer; play a tone for an incorrect one."""
+    led.off()
+    buzzer.stop()
+
     if correct:
-        led.on()
-        sleep(0.5)
-        led.off()
+        for i in range(3):
+            led.on()
+            sleep(0.2)
+            led.off()
+            sleep(0.2)
     else:
         buzzer.play(440)
         sleep(0.3)
