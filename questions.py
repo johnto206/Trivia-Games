@@ -120,13 +120,33 @@ questions = [
     "answer": 2
   },
   {
-    "question": "What's the best TV show from 2026?",
+    "question": "What's Emily's favorite TV show from 2026?",
     "options": [
       "The Body",
       "Adults",
-      "Yellowjackets",
+      "Heated Rivalry",
       "The Pitt"
     ],
+    "answer": 3
+  }
+  {
+    "question": "How many raves, on average does John go to every year?",
+    "options": [
+      "5",
+      "25",
+      "9",
+      "67"
+    ],
     "answer": 2
+  }
+{
+    "question": "How many hours does John work every week?",
+    "options": [
+      "20",
+      "unemployed",
+      "12",
+      "30"
+    ],
+    "answer": 4
   }
 ]
