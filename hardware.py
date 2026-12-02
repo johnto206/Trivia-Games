@@ -2,9 +2,8 @@ from gpiozero import LED, Buzzer
 from time import sleep
 
 # BCM GPIO pin numbers.
-# Confirm these match the physical wiring before running the game.
-LED_PIN = 17
-BUZZER_PIN = 27
+LED_PIN = 20
+BUZZER_PIN = 21
 
 led = LED(LED_PIN)
 buzzer = Buzzer(BUZZER_PIN)
