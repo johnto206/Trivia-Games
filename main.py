@@ -14,12 +14,13 @@ def play_game():
         return
 
     shuffled_questions = random.sample(questions, len(questions))
-
+    
     print("Welcome to Trivia Games!")
     print("Use the keypad to select A, B, C, or D.")
     print("")
 
     for question_number, question in enumerate(shuffled_questions, start=1):
+        show_feedback(False)
         print()
         print("Question", question_number, "of", len(shuffled_questions))
         print(question["question"])
