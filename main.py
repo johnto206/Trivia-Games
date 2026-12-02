@@ -1,20 +1,32 @@
+import random
+
 from questions import questions
 from keypad import get_answer, close_keypad
 from hardware import show_feedback, close_hardware
+
 
 def play_game():
     score = 0
     letters = ["A", "B", "C", "D"]
 
+    if len(questions) == 0:
+        print("No trivia questions are available.")
+        return
+
     shuffled_questions = random.sample(questions, len(questions))
 
-    for question in shuffled_questions:
+    print("Welcome to Trivia Games!")
+    print("Use the keypad to select A, B, C, or D.")
+    print("")
+
+    for question_number, question in enumerate(shuffled_questions, start=1):
         print()
+        print("Question", question_number, "of", len(shuffled_questions))
         print(question["question"])
 
         for i in range(len(question["options"])):
             print(letters[i] + ". " + question["options"][i])
-            
+
         print("Press a button to choose your answer.")
         answer = get_answer()
 
@@ -25,11 +37,21 @@ def play_game():
         else:
             print("Incorrect!")
             print("Correct answer:", letters[question["answer"]])
+            print(question["options"][question["answer"]])
             show_feedback(False)
 
     print()
-    print("Final Score:", score, "/", len(questions))
+    print("Game over!")
+    print("Final Score:", score, "/", len(shuffled_questions))
 
-play_game()
-close_keypad()
-close_hardware()
+
+if __name__ == "__main__":
+    try:
+        play_game()
+    except KeyboardInterrupt:
+        print("\nGame stopped.")
+    finally:
+        try:
+            close_keypad()
+        finally:
+            close_hardware()
