@@ -108,7 +108,7 @@ questions = [
       "Chud"
     ],
     "answer": 3
-  }
+  },
   {
     "question": "What's the best online daily game?",
     "options": [
@@ -118,9 +118,9 @@ questions = [
       "Noillirk"
     ],
     "answer": 2
-  }
-{
-    "question": "What's the best TV show from 2026? ",
+  },
+  {
+    "question": "What's the best TV show from 2026?",
     "options": [
       "The Body",
       "Adults",
