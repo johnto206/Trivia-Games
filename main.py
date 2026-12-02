@@ -2,7 +2,7 @@ import random
 
 from questions import questions
 from keypad import get_answer, close_keypad
-from hardware import show_feedback, close_hardware
+from hardware import show_feedback, close_hardware, def led_off()
 
 
 def play_game():
@@ -20,7 +20,7 @@ def play_game():
     print("")
 
     for question_number, question in enumerate(shuffled_questions, start=1):
-        show_feedback(False)
+        led_off()
         print()
         print("Question", question_number, "of", len(shuffled_questions))
         print(question["question"])
