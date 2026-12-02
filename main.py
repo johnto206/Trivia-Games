@@ -2,10 +2,11 @@ import random
 
 from questions import questions
 from keypad import get_answer, close_keypad
-from hardware import show_feedback, close_hardware, def led_off()
+from hardware import show_feedback, close_hardware, led_off
 
 
 def play_game():
+    led_off()
     score = 0
     letters = ["A", "B", "C", "D"]
 
