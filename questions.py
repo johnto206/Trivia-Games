@@ -1,4 +1,5 @@
 #Mixture of personal trivia about Jess, John, and Emily and general knowledge trivia
+#Currently 18 questions
 questions = [
   {
     "question": "If Joe had a month, how many midterms would he grade?",
@@ -180,4 +181,5 @@ questions = [
     ],
     "answer": 4
   }
+
 ]
