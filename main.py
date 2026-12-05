@@ -1,10 +1,10 @@
 import random
-
+#brings specific methods, functions, and variables from questions, keypad, and hardware
 from questions import questions
 from keypad import get_answer, close_keypad
 from hardware import show_feedback, close_hardware, led_off
 
-
+#the corresponding letters (A,B,C,D) assigned to the numbers (1,2,3,4) on the 1x4 keypad
 def play_game():
     led_off()
     score = 0
