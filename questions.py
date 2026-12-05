@@ -1,3 +1,4 @@
+#Mixture of personal trivia about Jess, John, and Emily and general knowledge trivia
 questions = [
   {
     "question": "If Joe had a month, how many midterms would he grade?",
@@ -146,6 +147,36 @@ questions = [
       "unemployed",
       "12",
       "30"
+    ],
+    "answer": 4
+  }
+{
+    "question": "What is smallest country in the world?",
+    "options": [
+      "Liechtenstein",
+      "Vatican City",
+      "Monaco",
+      "Rwanda"
+    ],
+    "answer": 2
+  }
+{
+    "question": "Who is the main character of Jane Austen's novel \"Pride and Prejudice\"?",
+    "options": [
+      "Elizabeth Bennet",
+      "Lydia Bennet",
+      "Sylvia Wickham",
+      "Jane Bingley"
+    ],
+    "answer": 1
+  }
+{
+    "question": "When was George Washington sworn in as President of the United States?",
+    "options": [
+      "1800",
+      "1776",
+      "1784",
+      "1789"
     ],
     "answer": 4
   }
