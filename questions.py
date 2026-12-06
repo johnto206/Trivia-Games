@@ -119,7 +119,7 @@ questions = [
       "Globle",
       "Noillirk"
     ],
-    "answer": 2
+    "answer": 1
   },
   {
     "question": "What's Emily's favorite TV show from 2026?",
@@ -139,7 +139,7 @@ questions = [
       "9",
       "67"
     ],
-    "answer": 2
+    "answer": 1
   }
 {
     "question": "How many hours does John work every week?",
@@ -149,7 +149,7 @@ questions = [
       "12",
       "30"
     ],
-    "answer": 4
+    "answer": 3
   }
 {
     "question": "What is smallest country in the world?",
@@ -159,7 +159,7 @@ questions = [
       "Monaco",
       "Rwanda"
     ],
-    "answer": 2
+    "answer": 1
   }
 {
     "question": "Who is the main character of Jane Austen's novel \"Pride and Prejudice\"?",
@@ -169,7 +169,7 @@ questions = [
       "Sylvia Wickham",
       "Jane Bingley"
     ],
-    "answer": 1
+    "answer": 0
   }
 {
     "question": "When was George Washington sworn in as President of the United States?",
@@ -179,7 +179,7 @@ questions = [
       "1784",
       "1789"
     ],
-    "answer": 4
+    "answer": 3
   }
 
 ]
