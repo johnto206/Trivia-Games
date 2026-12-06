@@ -4,7 +4,6 @@ Our final project is a trivia game, where the user is asked a series of question
 
 ## Software Installations needed
 * Python3
-* 
 
 ## Hardware Installations Needed
 * A Raspberry Pi 5
@@ -14,15 +13,16 @@ Our final project is a trivia game, where the user is asked a series of question
 * (1)Externally driven piezo buzzer (PKM22EPP-40 mmurata)
 * 1x4 membrane input keypad
 * PI GPIO-T Plus V2.5 Extension Board (optional)
-* add pic of schematic
+* Hardware schematic below
+ ![Hardware](hardware_schecmatic.png)
 
 ## Files and Code Overview
-  **hardware.py**
-    * Tests and controls the LED and buzzer
-  **keypad.py**
-    * Takes in user input from the 1x4 keypad and returns the user's selected answer
-  **questions.py**
-    * 
+ * **hardware.py**
+   * Tests and controls the LED and buzzer
+ * **keypad.py**
+   * Takes in user input from the 1x4 keypad and returns the user's selected answer
+ * **questions.py**
+   * Dictionary of 20 questions that 
 
 ## Linux commands to run the game
 
