@@ -14,7 +14,7 @@ Our final project is a trivia game, where the user is asked a series of question
 * 1x4 membrane input keypad
 * PI GPIO-T Plus V2.5 Extension Board (optional)
 * Hardware schematic below
- ![Hardware](hardware_schecmatic.png)
+ ![Hardware](hardware_schematic.png)
 
 ## Files and Code Overview
  * **hardware.py**
