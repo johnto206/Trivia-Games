@@ -180,6 +180,26 @@ questions = [
       "1789"
     ],
     "answer": 3
+  },
+  {
+    "question": "What is the most popular flavor of CapriSun?",
+    "options": [
+      "Pacific Cooler",
+      "Fruit Punch",
+      "Wild Cherry",
+      "Kiwi Strawberry"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Which of these characters are still alive at the end of the Hunger Games trilogy?",
+    "options": [
+      "Finnick",
+      "President Snow",
+      "Gale",
+      "Rue"
+    ],
+    "answer": 2
   }
 
 ]
