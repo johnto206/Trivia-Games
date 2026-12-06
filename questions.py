@@ -130,7 +130,7 @@ questions = [
       "The Pitt"
     ],
     "answer": 3
-  }
+  },
   {
     "question": "How many raves, on average does John go to every year?",
     "options": [
@@ -140,7 +140,7 @@ questions = [
       "67"
     ],
     "answer": 1
-  }
+  },
 {
     "question": "How many hours does John work every week?",
     "options": [
@@ -150,7 +150,7 @@ questions = [
       "30"
     ],
     "answer": 3
-  }
+  },
 {
     "question": "What is smallest country in the world?",
     "options": [
@@ -160,7 +160,7 @@ questions = [
       "Rwanda"
     ],
     "answer": 1
-  }
+  },
 {
     "question": "Who is the main character of Jane Austen's novel \"Pride and Prejudice\"?",
     "options": [
@@ -170,7 +170,7 @@ questions = [
       "Jane Bingley"
     ],
     "answer": 0
-  }
+  },
 {
     "question": "When was George Washington sworn in as President of the United States?",
     "options": [
