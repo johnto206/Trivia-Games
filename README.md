@@ -5,7 +5,7 @@ Our final project is a trivia game, where the user is asked a series of question
 ## Software Installations needed
 * Python3
 
-## Hardware Installations Needed
+## Hardware Materials Needed for Circuit
 * A Raspberry Pi 5
 * (1) LED
 * (1) 1k Ω  resistor
