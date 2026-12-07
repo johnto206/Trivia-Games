@@ -30,6 +30,8 @@ Our final project is a trivia game, where the user is asked a series of question
     * Main trivia game run here and displayed in terminal
     * Randomizes the questions from question.py
     * Checks the user's answers to the correct answer
+    * State diagram for main.py
+      ![Diagram](main_statediagram.png)
 
 ## Linux commands to run the game
 
