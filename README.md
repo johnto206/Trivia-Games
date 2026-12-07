@@ -4,6 +4,7 @@ Our final project is a trivia game, where the user is asked a series of question
 
 ## Software Installations needed
 * Python3
+* GPIO Zero Python Library
 
 ## Hardware Materials Needed for Circuit
 * A Raspberry Pi 5
@@ -19,28 +20,42 @@ Our final project is a trivia game, where the user is asked a series of question
 ## Files and Code Overview
  * **hardware.py**
    * Tests and controls the LED and buzzer
+   * Functions for LED flashing for correct answer
+   * Function for buzzer to play for incorrect answer
  * **keypad.py**
-   * Takes in user input from the 1x4 keypad and returns the user's selected answer
+   * Takes in user input from the 1x4 keypad and returns the user's selected answer to main
  * **questions.py**
-   * Dictionary of 20 questions that 
+   * List of dictionaries of the 20 questions with four possible answer choices and the index of the correct answer
+  * **main.py**
+    * Main trivia game run here and displayed in terminal
+    * Randomizes the questions from question.py
+    * Checks the user's answers to the correct answer
 
 ## Linux commands to run the game
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/johnto206/Trivia-Games.git
    ```
-2. Navigate to the project directory and install dependencies:
+2. Navigate to the project directory and install dependencies (if needed):
    ```bash
-   cd project-name
-   npm install
+   cd Trivia-Games
+   ```
+3. Update package:
+   ```bash
+   sudo apt update
+   ```
+3. If Python 3 and GPIO Zero not installed, install it before running the game:
+   ```bash
+   sudo apt install python3 python3-gpiozero
    ```
 
 ## How to use
-1. Run main.py
+1. Run main.py in the terminal
 2. Answer the question displayed by pressing the corresponding number on the keypad. (1→A, 2→B, 3→C, 4→D)
-3. If answer is correct, the 
-4. Once all problems are answered, final score calculated and displayed on the terminal
+3. If answer is correct, the LED flashes
+4. If incorrect, buzzer plays a sound
+5. Once all problems are answered, final score calculated and displayed on the terminal. 
 
 
 
